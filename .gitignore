@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+~$*
+npm-debug.txt
+error.txt
+
+# Report generation scripts (keep reports, not generators)
+format_final_report.py
+format_final_report_v2.py
+format_report.py
+generate_full_report.py
+humanize_report.py
+create_research_paper.py
+paper_content.py
+paper_helpers.py
+generate_graphs.py
+generate_research_graphs.py
+inspect2.py
+inspect_ref.py
+inspect_user.py
+capture_screenshots.py
+inspect_output.txt
+
+# Backup
+backup/
+
+# Camera (local only)
+camera/
